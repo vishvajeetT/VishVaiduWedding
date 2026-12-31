@@ -1,26 +1,21 @@
 # Vishvajeet & Vaidehi — Wedding Invitation
 
-A responsive, single-page wedding invitation designed for GitHub Pages.
+A responsive wedding invitation website designed for GitHub Pages.
 
 ## Included
-- `index.html` — complete invitation website
-- Ivory, sage green and gold palette; elegant modern typography
-- Wedding details and live countdown
-- Venue map link
-- Optional instrumental music control with an autoplay attempt after 3 seconds
-
-## Add music
-Place a music file named `music.mp3` in the same folder as `index.html`.
-Use audio you own or have permission to use. Browsers may block autoplay until a visitor taps the music button.
+- `index.html` — pastel floral invitation with a cinematic animated-door opening and elegant invitation-card reveal
+- `music.mp3` — instrumental background music used by the website
+- Haldi and Vidhi: 10 February 2027
+- Wedding: 11 February 2027 at 12:34 PM
+- Venue: Desai Banquets – Hotel Vivek, Mal Naka, Ratnagiri – 415612, Maharashtra, India
+- RSVP: Vishvajeet Tandale, +91 75074 52015, with WhatsApp and call links
+- Live wedding countdown and Google Maps link
 
 ## Publish with GitHub Pages
-1. Create a new GitHub repository (for example, `wedding-invitation`).
-2. Upload `index.html`, `README.md`, and optionally `music.mp3` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then save.
-6. Wait for GitHub Pages to publish. Your site will be available at:
-   `https://YOUR-USERNAME.github.io/wedding-invitation/`
+1. Upload both `index.html` and `music.mp3` to the root of your GitHub repository.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Choose branch **main** and folder **/(root)**, then save.
+5. Your site will be published at `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`.
 
-If the repository is named `YOUR-USERNAME.github.io`, the site URL is:
-`https://YOUR-USERNAME.github.io/`
+Music playback is started when a visitor opens the invitation. Browser autoplay rules can still prevent sound until a visitor interacts with the page; the music button remains available.
