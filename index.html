@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ed">
+  <title>Vishvajeet &amp; Vaidehi | Wedding Invitation</title>
+  <meta name="description" content="Together with our families, Vishvajeet and Vaidehi invite you to celebrate their wedding.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ivory:#f7f5ed; --paper:#fffdf7; --sage:#788a70; --deep:#344638;
+      --gold:#b99a55; --ink:#28352c; --muted:#687268;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0; color:var(--ink); background:var(--ivory);
+      font-family:"DM Sans",sans-serif; line-height:1.65;
+    }
+    .page {
+      width:min(920px, calc(100% - 30px)); margin:28px auto;
+      background:var(--paper); border:1px solid #e5dfce; position:relative;
+      box-shadow:0 18px 60px rgba(42,55,43,.08); overflow:hidden;
+    }
+    .page:before, .page:after {
+      content:""; position:absolute; pointer-events:none; border:1px solid #c8b47d;
+      inset:12px; z-index:2;
+    }
+    .page:after { inset:17px; border-color:#e5ddc7; }
+    .hero {
+      min-height:690px; padding:90px 50px 72px; text-align:center;
+      display:flex; flex-direction:column; align-items:center; justify-content:center;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(185,154,85,.13), transparent 48%),
+        linear-gradient(180deg,#fbfaf4 0%,#f4f3e9 100%);
+      position:relative;
+    }
+    .eyebrow { color:var(--sage); letter-spacing:.28em; text-transform:uppercase; font-size:.72rem; font-weight:600; }
+    .ornament { color:var(--gold); font-family:"Cormorant Garamond",serif; font-size:2.3rem; line-height:1; margin:22px 0; }
+    h1,h2,.names { font-family:"Cormorant Garamond",serif; font-weight:500; }
+    .names { font-size:clamp(3.7rem,9vw,6.4rem); line-height:.9; margin:10px 0; color:var(--deep); }
+    .amp { color:var(--gold); font-style:italic; font-size:.72em; }
+    .intro { max-width:490px; color:var(--muted); margin:25px auto 0; font-size:.96rem; }
+    .date-line { margin-top:32px; color:var(--deep); letter-spacing:.16em; text-transform:uppercase; font-size:.82rem; }
+    .hero-flourish { margin-top:42px; color:var(--sage); font-size:1.5rem; letter-spacing:.7em; }
+    section { padding:64px 34px; text-align:center; position:relative; }
+    .section-label { text-transform:uppercase; color:var(--sage); letter-spacing:.22em; font-size:.7rem; font-weight:600; }
+    h2 { font-size:clamp(2.5rem,6vw,3.5rem); line-height:1.05; color:var(--deep); margin:12px 0 18px; }
+    .rule { width:56px; height:1px; background:var(--gold); margin:22px auto; }
+    .event-date { font-family:"Cormorant Garamond",serif; font-size:2rem; color:var(--deep); }
+    .event-time { color:var(--sage); font-size:.9rem; letter-spacing:.12em; text-transform:uppercase; margin-top:4px; }
+    .venue { font-family:"Cormorant Garamond",serif; font-size:1.7rem; color:var(--deep); margin:22px 0 4px; }
+    .address { color:var(--muted); font-size:.92rem; }
+    .map-link {
+      display:inline-block; margin-top:24px; padding:11px 23px; border:1px solid var(--sage);
+      color:var(--deep); text-decoration:none; font-size:.78rem; letter-spacing:.08em;
+      text-transform:uppercase; transition:.2s;
+    }
+    .map-link:hover { background:var(--sage); color:white; }
+    .rsvp-name { font-family:"Cormorant Garamond",serif; font-size:1.8rem; color:var(--deep); margin:12px 0 2px; }
+    .rsvp-phone { color:var(--muted); font-size:1rem; letter-spacing:.04em; }
+    .rsvp-actions { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; margin-top:24px; }
+    .rsvp-link {
+      display:inline-block; padding:11px 23px; border:1px solid var(--sage); color:var(--deep);
+      text-decoration:none; font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; transition:.2s;
+    }
+    .rsvp-link.primary { background:var(--sage); color:white; }
+    .rsvp-link:hover { background:var(--deep); border-color:var(--deep); color:white; }
+    .countdown { display:flex; justify-content:center; gap:clamp(12px,4vw,38px); margin-top:30px; }
+    .countdown div { min-width:58px; }
+    .countdown strong { display:block; font-family:"Cormorant Garamond",serif; font-size:2.2rem; font-weight:500; color:var(--deep); line-height:1; }
+    .countdown span { display:block; color:var(--muted); font-size:.65rem; letter-spacing:.12em; text-transform:uppercase; margin-top:8px; }
+    .closing { background:#edf0e8; padding:60px 34px 72px; }
+    .closing p { color:var(--muted); max-width:480px; margin:0 auto; }
+    footer { text-align:center; padding:28px 20px 34px; color:#899184; font-family:"Cormorant Garamond",serif; font-size:1.1rem; }
+    .music {
+      position:fixed; right:18px; bottom:18px; z-index:5; border:1px solid #c5b47e;
+      background:var(--paper); color:var(--deep); padding:11px 15px; border-radius:30px;
+      box-shadow:0 5px 20px #00000012; font:500 .75rem "DM Sans",sans-serif; cursor:pointer;
+    }
+    @media(max-width:600px) {
+      .page { margin:10px auto; width:calc(100% - 16px); }
+      .hero { min-height:610px; padding:75px 24px 55px; }
+      section { padding:54px 22px; }
+      .page:before { inset:8px; } .page:after { inset:13px; }
+      .intro { font-size:.9rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="eyebrow">Together with our families</div>
+      <div class="ornament">✦ &nbsp; ❧ &nbsp; ✦</div>
+      <div class="eyebrow">Joyfully invite you to celebrate the wedding of</div>
+      <div class="names">Vishvajeet<br><span class="amp">&amp;</span><br>Vaidehi</div>
+      <p class="intro">Two hearts, two families, and a beautiful beginning. Your presence and blessings will make our special day even more memorable.</p>
+      <div class="date-line">Thursday · 11 February 2027</div>
+      <div class="hero-flourish">❧ ✦ ❧</div>
+    </header>
+
+    <section id="celebration">
+      <div class="section-label">The celebration</div>
+      <h2>Please join us</h2>
+      <div class="rule"></div>
+      <div class="event-date">11 February 2027</div>
+      <div class="event-time">12:34 in the afternoon</div>
+      <div class="venue">Desai Banquets – Hotel Vivek</div>
+      <div class="address">Mal Naka, Ratnagiri – 415612, Maharashtra, India</div>
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Desai+Banquets+Hotel+Vivek+Mal+Naka+Ratnagiri" target="_blank" rel="noopener">View venue on map ↗</a>
+    </section>
+
+    <section id="pre-wedding">
+      <div class="section-label">Wedding festivities</div>
+      <h2>Haldi &amp; Vidhi</h2>
+      <div class="rule"></div>
+      <div class="event-date">10 February 2027</div>
+      <div class="event-time">Haldi ceremony &amp; wedding rituals</div>
+    </section>
+
+    <section id="rsvp">
+      <div class="section-label">Kindly respond</div>
+      <h2>RSVP</h2>
+      <div class="rule"></div>
+      <div class="rsvp-name">Vishvajeet Tandale</div>
+      <div class="rsvp-phone">+91 75074 52015</div>
+      <div class="rsvp-actions">
+        <a class="rsvp-link primary" href="https://wa.me/917507452015?text=Hello%2C%20I%27m%20responding%20to%20the%20wedding%20invitation%20of%20Vishvajeet%20%26%20Vaidehi." target="_blank" rel="noopener">WhatsApp RSVP ↗</a>
+        <a class="rsvp-link" href="tel:+917507452015">Call Vishvajeet</a>
+      </div>
+    </section>
+
+    <section id="countdown">
+      <div class="section-label">Counting down to forever</div>
+      <h2>See you there</h2>
+      <div class="countdown" aria-live="off">
+        <div><strong id="days">—</strong><span>Days</span></div>
+        <div><strong id="hours">—</strong><span>Hours</span></div>
+        <div><strong id="minutes">—</strong><span>Minutes</span></div>
+        <div><strong id="seconds">—</strong><span>Seconds</span></div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="ornament">❧</div>
+      <h2>With love,<br>Vishvajeet &amp; Vaidehi</h2>
+      <p>We look forward to celebrating this new chapter with you. Your love, presence and blessings mean the world to us.</p>
+    </section>
+    <footer>Made with love · 2027</footer>
+  </main>
+
+  <!-- Add your licensed/original instrumental audio file as music.mp3 in this folder. -->
+  <audio id="weddingMusic" preload="none" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+  <button class="music" id="musicToggle" type="button" aria-label="Play wedding music">♫ Play music</button>
+
+  <script>
+    const target = new Date("2027-02-11T12:34:00+05:30").getTime();
+    function updateCountdown() {
+      let diff = Math.max(0, target - Date.now());
+      const values = {
+        days: Math.floor(diff / 86400000),
+        hours: Math.floor(diff / 3600000) % 24,
+        minutes: Math.floor(diff / 60000) % 60,
+        seconds: Math.floor(diff / 1000) % 60
+      };
+      for (const [id, value] of Object.entries(values)) {
+        document.getElementById(id).textContent = String(value).padStart(2, "0");
+      }
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    const audio = document.getElementById("weddingMusic");
+    const toggle = document.getElementById("musicToggle");
+    let playing = false;
+    async function playMusic() {
+      try {
+        await audio.play();
+        playing = true;
+        toggle.textContent = "♫ Pause music";
+        toggle.setAttribute("aria-label", "Pause wedding music");
+      } catch (_) {
+        toggle.textContent = "♫ Tap to play music";
+      }
+    }
+    function pauseMusic() {
+      audio.pause();
+      playing = false;
+      toggle.textContent = "♫ Play music";
+      toggle.setAttribute("aria-label", "Play wedding music");
+    }
+    toggle.addEventListener("click", () => playing ? pauseMusic() : playMusic());
+    // Attempt autoplay after 3 seconds; browsers may require a tap first.
+    window.addEventListener("load", () => setTimeout(playMusic, 3000));
+  </script>
+</body>
+</html>
